@@ -15,9 +15,7 @@ services:
       - postgres_data:/var/lib/postgresql/data
 
   app:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    image: registry.gitlab.com/fado-ai/short-link:latest
     container_name: shortlink_app
     restart: unless-stopped
     ports:
