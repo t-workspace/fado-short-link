@@ -21,12 +21,10 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
         password: configService.getOrThrow('PG_PASSWORD'),
         database: configService.getOrThrow('PG_DATABASE'),
         entities: [__dirname + '/**/*.entity.{js,ts}'],
+        ssl: false,
         autoLoadEntities: true,
         synchronize: true,
         logging: false,
-        ssl: {
-          rejectUnauthorized: false,
-        },
       }),
       inject: [ConfigService],
     }),
