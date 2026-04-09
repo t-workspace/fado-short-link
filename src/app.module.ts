@@ -22,7 +22,7 @@ import { ApiKeyMiddleware } from './auth.middleware';
         password: configService.getOrThrow('PG_PASSWORD'),
         database: configService.getOrThrow('PG_DATABASE'),
         entities: [__dirname + '/**/*.entity.{js,ts}'],
-        ssl: false,
+        ssl: true,
         autoLoadEntities: true,
         synchronize: true,
         logging: false,
